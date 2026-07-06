@@ -1,4 +1,4 @@
-# Car-Claim-Insurance-
+# Car-Claim-Insurance
 
 ## Project Title: Insurance Risk Segmentation & Claims Behaviour Analysis
 
